@@ -1,0 +1,1094 @@
+{
+  "schema_version": 2,
+  "paper_title": "Disproof of the Cyclic Deficiency Bound def_c(G) <= |V(G)| (arXiv:1711.04292v1 Conjecture 5.4)",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "CyclicDeficiency",
+    "root_module": "CyclicDeficiency.Verify",
+    "verify_file": "CyclicDeficiency/Verify.lean",
+    "axioms_out": "CyclicDeficiency/axioms.out",
+    "receipt_json": "CyclicDeficiency/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": true,
+    "closure_hashes": {
+      "CyclicDeficiency.lean": "ee89b27eabdea91fd9b484a83d9f6c4898ae5fb92063dc0781dd4cbb89d7aa6d",
+      "CyclicDeficiency/ArcEquiv.lean": "1afecf5fc4e14e2d66c4a2273f676b234f06060a5d37145a0dbda2365d5f5f02",
+      "CyclicDeficiency/Basic.lean": "3598b32a674e34a33ede0bba004b1beeab8b525c138143d9d0b10aae807ffc5d",
+      "CyclicDeficiency/Deficiency.lean": "8686b0743e732da563d7848c95fbd8e13e747f80b047ea0259f19139d7f1186c",
+      "CyclicDeficiency/Defs.lean": "7c1a5ea4a40cb5930ad97b059548af8fec3662b1539a4861c1ab4c28f55b6656",
+      "CyclicDeficiency/ExactAsymptoticUpper.lean": "3f4e7271894963d44b9f85b36e3e606a659b9db1e349d35b1018777c184bd5e1",
+      "CyclicDeficiency/MidpointUpper.lean": "ed255dd95f0aaf72f30a218c092c1b3f02b77252e0741404198dcd555ea0fa54",
+      "CyclicDeficiency/Verify.lean": "89e14b25408ae758bf221dd445216ae1af3258150287f65c1c160aa6cdaf539c"
+    },
+    "closure_code_signatures": {
+      "CyclicDeficiency.lean": {
+        "code_sha256": "4ce6ecef564c5f671585cc958803eea8880cdc9dbea8c9588e66b37d08931cf5",
+        "code_lines": 7,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/ArcEquiv.lean": {
+        "code_sha256": "3d008ca399afd39e3a3112e9b4ddff6a253c9f39a13ec8a17e2ff44a691519ef",
+        "code_lines": 364,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            204,
+            false,
+            "decl_doc"
+          ],
+          [
+            220,
+            false,
+            "decl_doc"
+          ],
+          [
+            234,
+            false,
+            "decl_doc"
+          ],
+          [
+            311,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/Basic.lean": {
+        "code_sha256": "ddff0ce3b47ee951e11f49e7ecde612c4bb861d9e3e3add4c535feb1a0818ad1",
+        "code_lines": 1171,
+        "doc_slots": [
+          [
+            15,
+            false,
+            "mod_doc"
+          ],
+          [
+            219,
+            false,
+            "decl_doc"
+          ],
+          [
+            226,
+            false,
+            "decl_doc"
+          ],
+          [
+            518,
+            false,
+            "decl_doc"
+          ],
+          [
+            798,
+            false,
+            "decl_doc"
+          ],
+          [
+            1139,
+            false,
+            "decl_doc"
+          ],
+          [
+            1146,
+            false,
+            "decl_doc"
+          ],
+          [
+            1160,
+            false,
+            "decl_doc"
+          ],
+          [
+            1165,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/Deficiency.lean": {
+        "code_sha256": "8beeac469dab4c0d6284e6d897148e57b5f3008a6f5ea83341c50755d4d26d92",
+        "code_lines": 125,
+        "doc_slots": [
+          [
+            11,
+            false,
+            "mod_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            51,
+            false,
+            "decl_doc"
+          ],
+          [
+            58,
+            false,
+            "decl_doc"
+          ],
+          [
+            76,
+            false,
+            "decl_doc"
+          ],
+          [
+            121,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/Defs.lean": {
+        "code_sha256": "64731ec1fe5deacd0886a9bf5bf6d538ec05c51dc2da3fd4cbe4497834722a4a",
+        "code_lines": 54,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            38,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            43,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            51,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/ExactAsymptoticUpper.lean": {
+        "code_sha256": "ee2b03a01ecc95ec147629635a6521400cb9a87c3966b03d024849878acc7422",
+        "code_lines": 1244,
+        "doc_slots": [
+          [
+            18,
+            false,
+            "mod_doc"
+          ],
+          [
+            99,
+            false,
+            "decl_doc"
+          ],
+          [
+            301,
+            false,
+            "decl_doc"
+          ],
+          [
+            362,
+            false,
+            "decl_doc"
+          ],
+          [
+            381,
+            false,
+            "decl_doc"
+          ],
+          [
+            404,
+            false,
+            "decl_doc"
+          ],
+          [
+            451,
+            false,
+            "decl_doc"
+          ],
+          [
+            479,
+            false,
+            "decl_doc"
+          ],
+          [
+            516,
+            false,
+            "decl_doc"
+          ],
+          [
+            543,
+            false,
+            "decl_doc"
+          ],
+          [
+            586,
+            false,
+            "decl_doc"
+          ],
+          [
+            729,
+            false,
+            "decl_doc"
+          ],
+          [
+            741,
+            false,
+            "decl_doc"
+          ],
+          [
+            935,
+            false,
+            "decl_doc"
+          ],
+          [
+            973,
+            false,
+            "decl_doc"
+          ],
+          [
+            995,
+            false,
+            "decl_doc"
+          ],
+          [
+            1124,
+            false,
+            "decl_doc"
+          ],
+          [
+            1131,
+            false,
+            "decl_doc"
+          ],
+          [
+            1149,
+            false,
+            "decl_doc"
+          ],
+          [
+            1163,
+            false,
+            "decl_doc"
+          ],
+          [
+            1181,
+            false,
+            "decl_doc"
+          ],
+          [
+            1199,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/MidpointUpper.lean": {
+        "code_sha256": "5ed89898b27144a443e1dd42a2dfb8a269243d3dcf50a28632b99831053d4246",
+        "code_lines": 969,
+        "doc_slots": [
+          [
+            11,
+            false,
+            "mod_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            280,
+            false,
+            "decl_doc"
+          ],
+          [
+            341,
+            false,
+            "decl_doc"
+          ],
+          [
+            343,
+            false,
+            "decl_doc"
+          ],
+          [
+            796,
+            false,
+            "decl_doc"
+          ],
+          [
+            848,
+            false,
+            "decl_doc"
+          ],
+          [
+            956,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "CyclicDeficiency/Verify.lean": {
+        "code_sha256": "f220ef51ef52cd5d6d40664a94b166b3f61ae90171e5dbaa8ed0a1159a77269c",
+        "code_lines": 22,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "lakefile_stanzas": "34ee82940f4b9e37210a9d8513b97a5ce4fa17e122dd77a858eadb5e1dd32d5d"
+    },
+    "snapshot_json": "trust-snapshot.json"
+  },
+  "core_definitions": [
+    {
+      "name": "CyclicDeficiency.IsProperEdgeColoring",
+      "role": "core",
+      "prose_ref": "Proper edge colourings (Section 2)",
+      "note": "Edges at a common vertex receive different colours."
+    },
+    {
+      "name": "CyclicDeficiency.CyclicDeficiencyLe",
+      "role": "core",
+      "prose_ref": "Cyclic deficiency, arc form (Section 2, Definition 14, Corollary 16, and Lemmas 15, 17-18)",
+      "note": "def_c(G) <= d, stated through a proper t-colouring and one arc of Z_t per vertex covering its colours."
+    },
+    {
+      "name": "CyclicDeficiency.repunit3",
+      "role": "core",
+      "prose_ref": "The graphs G_h (Section 2, Definition 19)",
+      "note": "repunit3 h = (3^h - 1)/2 = 1 + 3 + ... + 3^(h-1)."
+    },
+    {
+      "name": "CyclicDeficiency.nInternal",
+      "role": "core",
+      "prose_ref": "The graphs G_h (Section 2, Definition 19)",
+      "note": "Number of internal vertices of the ternary tree."
+    },
+    {
+      "name": "CyclicDeficiency.nTree",
+      "role": "core",
+      "prose_ref": "The graphs G_h (Section 2, Definition 19)",
+      "note": "Number of vertices of the ternary tree; also the index of the apex."
+    },
+    {
+      "name": "CyclicDeficiency.nVerts",
+      "role": "core",
+      "prose_ref": "The graphs G_h (Section 2, Definition 19)",
+      "note": "Order of G_h: the tree plus one apex."
+    },
+    {
+      "name": "CyclicDeficiency.ternaryTreeApex",
+      "role": "core",
+      "prose_ref": "The graphs G_h (Section 2, Definition 19)",
+      "note": "The graph G_h as a simple graph on Fin (nVerts h): parent-child edges of the tree and apex-leaf edges."
+    },
+    {
+      "name": "CyclicDeficiency.addPendants",
+      "role": "core",
+      "prose_ref": "Interval deficiency (Section 4)",
+      "note": "The graph G + p: G with p_v new pendant vertices attached to each vertex v."
+    },
+    {
+      "name": "CyclicDeficiency.IsIntervalColoring",
+      "role": "core",
+      "prose_ref": "Interval deficiency (Section 4)",
+      "note": "A proper edge colouring by natural numbers whose colour set at every vertex is an interval of consecutive integers."
+    },
+    {
+      "name": "CyclicDeficiency.DeficiencyLe",
+      "role": "core",
+      "prose_ref": "Interval deficiency (Section 4)",
+      "note": "def(G) <= d: some pendant counts p with sum at most d make G + p interval colourable."
+    },
+    {
+      "name": "CyclicDeficiency.incidentColors",
+      "role": "core",
+      "prose_ref": "Incident colour set S(v, alpha) (Section 2)",
+      "note": "The finite set of colours assigned by alpha to edges incident to vertex v."
+    },
+    {
+      "name": "CyclicDeficiency.IsCyclicInterval",
+      "role": "core",
+      "prose_ref": "Cyclic interval modulo t (Section 2, Definition 14)",
+      "note": "A subset A of Fin t such that A or its complement Finset.univ \\ A is an interval (Set.OrdConnected)."
+    },
+    {
+      "name": "CyclicDeficiency.CyclicDeficiencyAddLe",
+      "role": "core",
+      "prose_ref": "Cyclic deficiency, colour-addition form (Section 2, Definition 14)",
+      "note": "def_c(G) <= d via added colour sets B_v making S(v, alpha) union B_v a cyclic interval modulo t with sum |B_v| <= d."
+    },
+    {
+      "name": "CyclicDeficiency.cyclicDeficiency",
+      "role": "core",
+      "prose_ref": "Exact cyclic deficiency def_c(G) (Section 2, Definition 14)",
+      "note": "Exact minimum def_c(G) = sInf {d : Nat | CyclicDeficiencyLe G d} (noncomputable; for every G_h with h >= 1 the set is witnessed nonempty)."
+    },
+    {
+      "name": "CyclicDeficiency.instDecidableRelTernaryTreeApex",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Decidability instance for the adjacency of ternaryTreeApex h, derived from its definition (Defs.lean); it adds no axiom and does not change the graph."
+    }
+  ],
+  "sanity_witnesses": [
+    {
+      "decl": "CyclicDeficiency.Sanity.nVerts_eight",
+      "expected_equality": "nVerts 8 = 9842",
+      "description": "The order of G_8, checked by kernel evaluation."
+    },
+    {
+      "decl": "CyclicDeficiency.Sanity.nVerts_one",
+      "expected_equality": "nVerts 1 = 5",
+      "description": "The order of G_1 (four tree vertices plus the apex), checked by kernel evaluation."
+    }
+  ],
+  "theorem_signatures": [
+    {
+      "claim_id": "C3",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_ge",
+      "applicability": "instantiable",
+      "assumptions_plain": "h and d are natural numbers with 1 <= h and def_c(G_h) <= d.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_ge_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C2",
+      "decl": "CyclicDeficiency.not_cyclic_deficiency_ternaryTreeApex",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 8 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.not_cyclic_deficiency_ternaryTreeApex_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C1",
+      "decl": "CyclicDeficiency.not_cyclic_deficiency_le_card_vertices",
+      "applicability": "unconditional",
+      "assumptions_plain": "None; closed statement.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C12",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 2 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C15",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_upper",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 2 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C20",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_tendsto",
+      "applicability": "unconditional",
+      "assumptions_plain": "None; closed limit statement as h -> infinity.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C11",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_one",
+      "applicability": "unconditional",
+      "assumptions_plain": "None; closed base-case statement for G_1.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C13",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le_linear",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 1 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_linear_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C16",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_upper_nat",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 2 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C17",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_linear",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 1 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_linear_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C18",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le_nVerts_of_le_five",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 1 <= h and h <= 5.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_nVerts_of_le_five_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C19",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_sandwich",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 2 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_le_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C8",
+      "decl": "CyclicDeficiency.isCyclicInterval_iff_arc",
+      "applicability": "instantiable",
+      "assumptions_plain": "t >= 1 and A is a finite subset of Fin t.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.isCyclicInterval_iff_arc_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C14",
+      "decl": "CyclicDeficiency.cyclicDeficiencySet_add_le_iff_arc",
+      "applicability": "instantiable",
+      "assumptions_plain": "t >= 1, A is a finite subset of Fin t, and d is a natural number.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclicDeficiencySet_add_le_iff_arc_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C9",
+      "decl": "CyclicDeficiency.cyclicDeficiencyLe_iff_addLe",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a finite simple graph on Fin n with decidable adjacency, and d is a natural number.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclicDeficiencyLe_iff_addLe_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C10",
+      "decl": "CyclicDeficiency.degree_le_arc_len",
+      "applicability": "instantiable",
+      "assumptions_plain": "t >= 1, alpha is a proper t-edge colouring of G, and an arc of length len <= t covers the incident colours at vertex v.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.degree_le_arc_len_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C4",
+      "decl": "CyclicDeficiency.not_cyclic_deficiency_ternaryTreeApex_eight",
+      "applicability": "unconditional",
+      "assumptions_plain": "None; closed statement.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C5",
+      "decl": "CyclicDeficiency.cyclicDeficiencyLe_of_deficiencyLe",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a finite simple graph on Fin n with decidable adjacency, and d is a natural number with def(G) <= d.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclicDeficiencyLe_of_deficiencyLe_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C6",
+      "decl": "CyclicDeficiency.not_deficiency_ternaryTreeApex",
+      "applicability": "instantiable",
+      "assumptions_plain": "h is a natural number with 8 <= h.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.not_cyclic_deficiency_ternaryTreeApex_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C7",
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_ratio",
+      "applicability": "instantiable",
+      "assumptions_plain": "h and d are natural numbers with 1 <= h and def_c(G_h) <= d.",
+      "witness_status": "verified",
+      "witness_decl": "CyclicDeficiency.Sanity.cyclic_deficiency_ternaryTreeApex_ge_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "CyclicDeficiency.CyclicDeficiencyLe",
+      "trap": "nat_sub",
+      "operand_key": "- G.degree",
+      "guarded_obligation": "G.degree v <= len v",
+      "category": "intended_convention",
+      "guard_decl": "CyclicDeficiency.degree_le_arc_len",
+      "disposition": "CyclicDeficiency.degree_le_arc_len (Lemma 18) proves G.degree v <= len v for every proper t-edge colouring and covering arc of length len <= t, so natural subtraction never truncates."
+    },
+    {
+      "decl": "CyclicDeficiency.CyclicDeficiencyLe",
+      "trap": "nat_mod",
+      "operand_key": "% t",
+      "guarded_obligation": "1 <= t",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Reduction modulo t is the intended cyclic order on the t colours; the definition requires 1 <= t, so % t is never % 0."
+    },
+    {
+      "decl": "CyclicDeficiency.cyclicDeficiencySet_add_le_iff_arc",
+      "trap": "nat_mod",
+      "operand_key": "% t",
+      "guarded_obligation": "1 <= t",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis 1 <= t is explicit, so (start + j) % t is genuine cyclic reduction modulo t in [0, t) and never % 0."
+    },
+    {
+      "decl": "CyclicDeficiency.degree_le_arc_len",
+      "trap": "nat_mod",
+      "operand_key": "% t",
+      "guarded_obligation": "1 <= t",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis 1 <= t is explicit, so (start + j) % t is genuine cyclic reduction modulo t in [0, t) and never % 0."
+    },
+    {
+      "decl": "CyclicDeficiency.isCyclicInterval_iff_arc",
+      "trap": "nat_mod",
+      "operand_key": "% t",
+      "guarded_obligation": "1 <= t",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The hypothesis 1 <= t is explicit, so (start + j) % t is genuine cyclic reduction modulo t in [0, t) and never % 0."
+    },
+    {
+      "decl": "CyclicDeficiency.instDecidableRelTernaryTreeApex",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelTernaryTreeApex",
+      "guarded_obligation": "none",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A decidability instance for ternaryTreeApex derived from its definition; it adds no axiom and does not change what the adjacency relation means."
+    },
+    {
+      "decl": "CyclicDeficiency.instDecidableRelTreeAdj",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelTreeAdj",
+      "guarded_obligation": "none",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A decidability instance for treeAdj derived from its arithmetic definition; it adds no axiom and does not change what the tree adjacency relation means."
+    },
+    {
+      "decl": "CyclicDeficiency.cyclicDeficiency",
+      "trap": "sInf_empty",
+      "operand_key": "sInf",
+      "guarded_obligation": "{d : Nat | CyclicDeficiencyLe G d}.Nonempty",
+      "category": "intended_convention",
+      "guard_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_linear",
+      "disposition": "Nat.sInf returns 0 on the empty set; for every G_h with h >= 1, cyclic_deficiency_ternaryTreeApex_exact_linear explicitly exhibits a feasible d, so the set is nonempty (and Nat.sInf_mem gives attainment)."
+    },
+    {
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_upper_nat",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "2 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Modulus 2 is strictly positive; h % 2 = 0 encodes the exact parity of (-1)^h in 144 - 63(-1)^h (81 when even, 207 when odd)."
+    },
+    {
+      "decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_tendsto",
+      "trap": "real_div",
+      "operand_key": "/ ((h : Real) * 3^h)",
+      "guarded_obligation": "h >= 1 eventually",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Filter.Tendsto along Filter.atTop inspects only eventually large h (h >= 2 in the proof), where (h : Real) * 3^h > 0; the junk value 0 / 0 = 0 at h = 0 cannot affect the limit."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "C3",
+      "tex_label": "thm:bound",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every $h \\ge 1$ and every natural number $d$ with $\\mathrm{def}_c(G_h) \\le d$, $h\\,3^h + 5 \\le 2d + 5\\cdot 3^h$; equivalently, $2\\,\\mathrm{def}_c(G_h) \\ge (h - 5)\\,3^h + 5$.",
+      "short_title": "Lower bound $2\\,\\mathrm{def}_c(G_h) \\ge (h-5)\\,3^h + 5$ ($h \\ge 1$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_ge",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C2",
+      "tex_label": "cor:family",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every $h \\ge 8$ the graph $G_h$ satisfies $\\mathrm{def}_c(G_h) > |V(G_h)|$.",
+      "short_title": "$\\mathrm{def}_c(G_h) > |V(G_h)|$ for every $h \\ge 8$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.not_cyclic_deficiency_ternaryTreeApex",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C1",
+      "tex_label": "cor:disproof",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Conjecture 5.4 of arXiv:1711.04292v1, which states $\\mathrm{def}_c(G) \\le |V(G)|$ for every finite simple graph $G$, is false.",
+      "short_title": "Conjecture 5.4 of arXiv:1711.04292v1 is false",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.not_cyclic_deficiency_le_card_vertices",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C12",
+      "tex_label": "thm:upper",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "For every $h \\ge 2$, $2\\,\\mathrm{def}_c(G_h) \\le (4h - 7)\\,3^{h-1} + 5$, stated without division or subtraction as $\\exists d,\\; \\mathrm{def}_c(G_h) \\le d \\land 6d + 7\\cdot 3^h \\le 4h\\,3^h + 15$.",
+      "short_title": "Midpoint-shift upper bound $2\\,\\mathrm{def}_c(G_h) \\le (4h-7)\\,3^{h-1}+5$ ($h \\ge 2$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C15",
+      "tex_label": "thm:exact-upper",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every $h \\ge 2$, there exists a natural number $d$ with $\\mathrm{def}_c(G_h) \\le d$ and $72d \\le (36h - 73)\\,3^h + 144 - 63(-1)^h$ over $\\mathbb{Z}$; equivalently, $72\\,\\mathrm{def}_c(G_h) \\le (36h - 73)\\,3^h + 144 - 63(-1)^h$.",
+      "short_title": "Overlapping-range upper bound $72\\,\\mathrm{def}_c(G_h) \\le (36h-73)\\,3^h+144-63(-1)^h$ ($h \\ge 2$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_upper",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C20",
+      "tex_label": "cor:limit",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "$\\lim_{h\\to\\infty}\\mathrm{def}_c(G_h)/(h\\,3^h) = 1/2$.",
+      "short_title": "Exact asymptotic limit $\\lim_{h\\to\\infty}\\mathrm{def}_c(G_h)/(h\\,3^h) = 1/2$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_tendsto",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; closed limit statement.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C11",
+      "tex_label": "prop:g1",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Base case $h = 1$: $\\mathrm{def}_c(G_1) = 0$.",
+      "short_title": "Exact base case $\\mathrm{def}_c(G_1) = 0$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_one",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; closed base case.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C13",
+      "tex_label": "cor:upper-linear",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $h \\ge 1$, $3\\,\\mathrm{def}_c(G_h) \\le 2h\\,3^h$ (equivalently $\\mathrm{def}_c(G_h) \\le \\tfrac{2}{3}h\\,3^h$).",
+      "short_title": "Linear asymptotic upper bound $3\\,\\mathrm{def}_c(G_h) \\le 2h\\,3^h$ ($h \\ge 1$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le_linear",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C16",
+      "tex_label": "cor:exact-upper-nat",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $h \\ge 2$, there exists $d \\in \\mathbb{N}$ with $\\mathrm{def}_c(G_h) \\le d$ and $72d + 73\\cdot 3^h \\le 36h\\,3^h + c_h$, where $c_h = 81$ if $h$ is even and $c_h = 207$ if $h$ is odd.",
+      "short_title": "Subtraction-free natural-number upper bound ($h \\ge 2$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_upper_nat",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C17",
+      "tex_label": "cor:exact-linear",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every $h \\ge 1$, there exists $d \\in \\mathbb{N}$ with $\\mathrm{def}_c(G_h) \\le d$ and $2d \\le h\\,3^h$; equivalently, $2\\,\\mathrm{def}_c(G_h) \\le h\\,3^h$.",
+      "short_title": "Tight linear upper bound $2\\,\\mathrm{def}_c(G_h) \\le h\\,3^h$ ($h \\ge 1$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_exact_linear",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C18",
+      "tex_label": "cor:le-five",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every $h$ with $1 \\le h \\le 5$, $\\mathrm{def}_c(G_h) \\le |V(G_h)|$.",
+      "short_title": "Order bound holds for $1 \\le h \\le 5$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_le_nVerts_of_le_five",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C19",
+      "tex_label": "cor:sandwich",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $h \\ge 2$, $36(h - 5)\\,3^h + 180 \\le 72\\,\\mathrm{def}_c(G_h) \\le (36h - 73)\\,3^h + 144 - 63(-1)^h$.",
+      "short_title": "Two-sided sandwich on $72\\,\\mathrm{def}_c(G_h)$ ($h \\ge 2$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_sandwich",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C8",
+      "tex_label": "lem:arc-equiv",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $t \\ge 1$, a subset $A \\subseteq \\{0,\\dots,t-1\\}$ is a cyclic interval modulo $t$ if and only if $A$ is a cyclic arc of length at most $t$.",
+      "short_title": "Cyclic intervals modulo $t$ equal cyclic arcs",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.isCyclicInterval_iff_arc",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C14",
+      "tex_label": "cor:set-def",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $t \\ge 1$, $A \\subseteq \\{0,\\dots,t-1\\}$, and $d \\in \\mathbb{N}$, some $B$ of size $|B| \\le d$ makes $A \\cup B$ a cyclic interval modulo $t$ if and only if some cyclic arc of length $\\ell \\le t$ covers $A$ with $\\ell \\le |A| + d$.",
+      "short_title": "Per-set cyclic deficiency equals minimum covering arc excess",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclicDeficiencySet_add_le_iff_arc",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C9",
+      "tex_label": "lem:defc-equiv",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every finite simple graph $G$ and $d \\in \\mathbb{N}$, the arc-cover definition $\\mathrm{CyclicDeficiencyLe}\\; G\\; d$ holds if and only if the colour-addition definition $\\mathrm{CyclicDeficiencyAddLe}\\; G\\; d$ holds.",
+      "short_title": "Equivalence of arc-cover and colour-addition definitions",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclicDeficiencyLe_iff_addLe",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C10",
+      "tex_label": "lem:deg-le-arc",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Under any proper $t$-edge colouring ($t \\ge 1$), every covering arc at vertex $v$ of length $\\ell \\le t$ satisfies $\\deg v \\le \\ell$.",
+      "short_title": "Covering arc length is at least vertex degree ($\\deg v \\le \\ell$)",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.degree_le_arc_len",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C4",
+      "tex_label": "cor:g8",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "$\\mathrm{def}_c(G_8) \\ge 9844$, so $\\mathrm{def}_c(G_8) > 9842 = |V(G_8)|$.",
+      "short_title": "Concrete witness lower bound $\\mathrm{def}_c(G_8) \\ge 9844$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.not_cyclic_deficiency_ternaryTreeApex_eight",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; closed statement.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C5",
+      "tex_label": "lem:def-le",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Every finite simple graph $G$ satisfies $\\mathrm{def}_c(G) \\le \\mathrm{def}(G)$, where $\\mathrm{def}$ is the interval-colouring deficiency.",
+      "short_title": "$\\mathrm{def}_c(G) \\le \\mathrm{def}(G)$ for every finite simple graph $G$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclicDeficiencyLe_of_deficiencyLe",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Sections 2 and 4; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C6",
+      "tex_label": "cor:interval",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every $h \\ge 8$, $\\mathrm{def}(G_h) > |V(G_h)|$, where $\\mathrm{def}$ is the interval-colouring deficiency.",
+      "short_title": "$\\mathrm{def}(G_h) > |V(G_h)|$ for every $h \\ge 8$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.not_deficiency_ternaryTreeApex",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Sections 2 and 4; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C7",
+      "tex_label": "cor:ratio",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every $h \\ge 1$, $\\mathrm{def}_c(G_h) > ((h-6)/3)\\,|V(G_h)|$; in Lean, $h\\,|V(G_h)| < 3d + 6\\,|V(G_h)|$ for every natural number $d$ with $\\mathrm{def}_c(G_h) \\le d$.",
+      "short_title": "$\\mathrm{def}_c(G_h) > ((h-6)/3)\\,|V(G_h)|$ for every $h \\ge 1$",
+      "tier": "lean_kernel",
+      "lean_decl": "CyclicDeficiency.cyclic_deficiency_ternaryTreeApex_ratio",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    }
+  ]
+}

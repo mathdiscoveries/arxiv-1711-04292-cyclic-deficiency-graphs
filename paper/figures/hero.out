@@ -1,0 +1,5 @@
+hero.png 6.510 in x 1.650 in at 300 DPI (aspect 3.945)
+minimum label size 6.4 pt at print scale
+h=5: lower=0.0025, overlap=0.2996, mid=0.4354
+h=8: lower=0.1875, overlap=0.3733, mid=0.5209
+h=30: lower=0.4167, overlap=0.4662, mid=0.6278
