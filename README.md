@@ -89,8 +89,8 @@ Since `2 · |V(G_h)| = 3 · 3^h + 1`, theorem 3 gives `def_c(G_h) > |V(G_h)|` on
 shows that `def_c(G_h) / |V(G_h)|` grows without bound, theorem 18 verifies `def_c(G_h) ≤ |V(G_h)|`
 for `1 ≤ h ≤ 5` (leaving only `h ∈ {6, 7}` unresolved within this family), and theorems 15–20 match
 the lower bound's leading constant, giving `lim_{h → ∞} def_c(G_h) / (h · 3^h) = 1/2`. `G_8` is not
-claimed to be a smallest counterexample, and the least counterexample among all finite simple graphs
-is unknown to us.
+a smallest counterexample: Q. Wu's preprint (Prior Work) gives one with 39 vertices. The least order of a
+counterexample among all finite simple graphs is unknown to us.
 
 **Proof idea.** The `3^h` apex-leaf edges get distinct colors. For each leaf color and its
 partner `(3^h - 1) / 2` places further around the apex's cyclic order, a signed ternary digit
@@ -98,8 +98,9 @@ weight bound shows that at least `h` tree vertices have arcs covering a cycle ed
 two colors; double counting over the `3^h` leaf colors bounds `∑_{w ∈ tree} (len w - 1)` from
 below (`CyclicDeficiency/Basic.lean`). For theorem 5, an interval coloring `β` of
 `addPendants G p` reduced modulo a `t` above every color restricts to a proper coloring of `G`;
-at each vertex the arc starting at its least color covers the `deg v + p v` colors there without
-wrapping, so the excess is at most `p v` (`CyclicDeficiency/Deficiency.lean`). The arc-equivalence
+at each vertex with a color the arc starting at its least color covers the `deg v + p v` colors there
+without wrapping (a vertex with no color, such as an isolated vertex with `p v = 0`, takes the empty arc
+starting at `0`, as `exists_arc` does), so the excess is at most `p v` (`CyclicDeficiency/Deficiency.lean`). The arc-equivalence
 module (`CyclicDeficiency/ArcEquiv.lean`) characterizes order-connected subsets and complements in
 `Fin t` as modular arcs and converts between arc excess and added color sets (both per-set and
 graph-wide). For theorems 11–13
@@ -120,13 +121,11 @@ and standard axioms (`propext`, `Classical.choice`, `Quot.sound`) only.
   arXiv:1711.04292v1 (2017) (`https://arxiv.org/abs/1711.04292v1`): defines the cyclic
   deficiency `def_c(G)` (Definition 1) and states Conjecture 5.4, which this package refutes.
 
-Related work found in the logged literature search (companion archive:
-https://mathdiscoveries.org/results/arxiv-1711-04292-cyclic-deficiency-graphs); none of it
-refutes Conjecture 5.4:
+Related work found in the logged literature search; none of it refutes Conjecture 5.4:
 
 - **K. Giaro, M. Kubale and M. Małafiejski**, *Consecutive colorings of the edges of general
   graphs*, Discrete Math. 236 (2001) 131-143, Zbl 1007.05045, doi:10.1016/S0012-365X(00)00437-4 (read through the zbMATH
-  review only): introduces the deficiency `def(G)`.
+  review only): the deficiency `def(G)` of general graphs.
 - **A. S. Asratian and R. R. Kamalian**, *Investigation on interval edge-colorings of graphs*,
   J. Combin. Theory Ser. B 62 (1994) 34-43, Zbl 0805.05024, doi:10.1006/jctb.1994.1053: introduces interval edge colourings.
 - **D. de Werra and Ph. Solot**, *Compact cylindrical chromatic scheduling*,
@@ -167,7 +166,14 @@ refutes Conjecture 5.4:
   doi:10.1016/j.disc.2015.12.028: studies ordinary interval deficiency of generalized Hertz graphs;
   paywalled full text unread and class containment unresolved (10 indexed OpenAlex citers checked).
 
-Companion page and verification archive:
+Another disproof, on Zenodo since December 2026:
+
+- **Q. Wu**, *The deficiency of a graph can be quadratic in its order*, preprint (2026),
+  doi:10.5281/zenodo.25368483: states that Conjecture 5.4 and `def(G) <= |V(G)|` are both false, by other
+  graphs, with counterexamples to Conjecture 5.4 of 39, 58 and 183 vertices. The logged searches ended
+  before it was on Zenodo. We claim no priority over it.
+
+Companion page:
 <https://mathdiscoveries.org/results/arxiv-1711-04292-cyclic-deficiency-graphs>
 
 ## Package Layout
@@ -206,8 +212,8 @@ Companion page and verification archive:
 - `CyclicDeficiency/Verify.lean`: `#print axioms` for the 20 explicitly listed compared theorems
   (other declarations such as `Sanity.lean`, definitions, and compiler auxiliaries are not
   separately queried here); the kernel gate reads the printed axiom lists from the build log.
-- The source sentences each theorem formalizes are in the companion archive at
-  https://mathdiscoveries.org/results/arxiv-1711-04292-cyclic-deficiency-graphs.
+- An informal statement of each theorem is in `CyclicDeficiency/fidelity.json`
+  (`informal_statement`).
 - `formalization.yaml`: package metadata (`v0.4`).
 
 ## Building
@@ -220,4 +226,4 @@ lake build CyclicDeficiency Challenge Solution CyclicDeficiency.Sanity CyclicDef
 To compare `Challenge` and `Solution` with the external Palomar `comparator` binary, run
 `comparator comparator.json` in this directory.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
