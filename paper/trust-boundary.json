@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Disproof of the Cyclic Deficiency Bound $\\mathrm{def}_c(G)\\le |V(G)|$ (Conjecture 5.4 of arXiv:1711.04292v1)",
+  "paper_title": "Disproof of def_c(G) <= |V(G)| for cyclic deficiency",
   "human_referee_status": "pending",
   "lean": {
     "enabled": true,
