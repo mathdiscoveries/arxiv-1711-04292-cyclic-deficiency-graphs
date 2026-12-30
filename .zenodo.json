@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Disproof of the Cyclic Deficiency Bound def_c(G) <= |V(G)| (arXiv:1711.04292v1 Conjecture 5.4)",
+  "title": "Disproof of def_c(G) <= |V(G)| for cyclic deficiency",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -102,6 +102,26 @@
     },
     {
       "identifier": "https://doi.org/10.5281/zenodo.25368483",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1301.3811",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.15873",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1912.01546",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2003.06166",
       "relation": "references",
       "resource_type": "publication-preprint"
     }

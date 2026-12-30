@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Disproof of the Cyclic Deficiency Bound def_c(G) <= |V(G)| (arXiv:1711.04292v1 Conjecture 5.4)"
+  name: "Disproof of def_c(G) <= |V(G)| for cyclic deficiency"
   description: "Asratian, Casselgren, and Petrosyan (arXiv:1711.04292v1, Conjecture 5.4) conjectured that every finite simple graph G has cyclic deficiency def_c(G) <= |V(G)|. This pure-kernel Lean 4 package disproves Conjecture 5.4 and determines the exact asymptotic constant of def_c(G_h) for the height-h complete ternary tree plus apex joined to its 3^h leaves (|V(G_h)| = (3^(h+1) + 1)/2). It proves 2 def_c(G_h) >= (h - 5) 3^h + 5 (h >= 1), giving def_c(G_h) > |V(G_h)| for h >= 8, def_c(G_8) >= 9844 > 9842, and unbounded def_c(G_h)/|V(G_h)|; midpoint-shift upper bounds; and an overlapping-range coloring giving 72 def_c(G_h) <= (36h - 73) 3^h + 144 - 63(-1)^h (h >= 2), 2 def_c(G_h) <= h 3^h (h >= 1), def_c(G_h) <= |V(G_h)| for 1 <= h <= 5, the two-sided sandwich, and lim_{h->inf} def_c(G_h)/(h 3^h) = 1/2. It also proves arc-cover vs colour-addition equivalence and def_c(G) <= def(G). All 20 compared theorems use standard axioms only, zero sorry in the proof library, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1711-04292-cyclic-deficiency-graphs"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C15"]
 
 sources:
-  - title: "Disproof of the cyclic deficiency bound def_c(G) <= |V(G)|"
+  - title: "Disproof of def_c(G) <= |V(G)| for cyclic deficiency"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25366215"

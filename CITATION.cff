@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use this Lean 4 formalization, please cite it using the metadata below."
-title: "Disproof of the Cyclic Deficiency Bound def_c(G) <= |V(G)| (arXiv:1711.04292v1 Conjecture 5.4)"
+title: "Disproof of def_c(G) <= |V(G)| for cyclic deficiency"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

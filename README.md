@@ -1,4 +1,4 @@
-# Disproof of `def_c(G) ≤ |V(G)|` (arXiv:1711.04292v1 Conjecture 5.4) (`CyclicDeficiency`)
+# Disproof of def_c(G) <= |V(G)| for cyclic deficiency
 
 Pure-kernel Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization refuting Conjecture 5.4 of
 A. S. Asratian, C. J. Casselgren, and P. A. Petrosyan, *Cyclic Deficiency of Graphs*,
@@ -226,4 +226,4 @@ lake build CyclicDeficiency Challenge Solution CyclicDeficiency.Sanity CyclicDef
 To compare `Challenge` and `Solution` with the external Palomar `comparator` binary, run
 `comparator comparator.json` in this directory.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
